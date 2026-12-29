@@ -378,6 +378,14 @@ Q10821G5-S08 <qotom/q10821g5.md>
 RK9 Flash Header <roda/rk9/flash_header.md>
 ```
 
+## Samsung
+
+```{toctree}
+:maxdepth: 1
+
+NP350V5C <samsung/np350v5c.md>
+```
+
 ## SiFive
 
 ```{toctree}
